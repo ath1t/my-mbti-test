@@ -1,44 +1,47 @@
-# 🇲🇲 MBTI Personality Test (Burmese Version)
+<div align="center">
 
-ဤ Project သည် လူသားတို့၏ ကိုယ်ရည်ကိုယ်သွေးနှင့် စိတ်နေစိတ်ထားများကို ခွဲခြားသတ်မှတ်ပေးသော **MBTI (Myers-Briggs Type Indicator)** စစ်ဆေးမှုကို မြန်မာဘာသာဖြင့် အလွယ်တကူ ပြုလုပ်နိုင်ရန် ဖန်တီးထားသည့် Web Application တစ်ခု ဖြစ်ပါသည်။
+# 🇲🇲 MBTI Personality Test (Burmese Edition)
 
----
+**မြန်မာဘာသာဖြင့် အလွယ်တကူ စစ်ဆေးနိုင်သော ကိုယ်ရည်ကိုယ်သွေး စစ်ဆေးမှု Web Application**  
+*An accessible, responsive web application for taking the Myers-Briggs Type Indicator (MBTI) assessment in the Burmese language.*
 
-## link <https://ath1t.github.io/my-mbti-test/>
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Visit_Site-2ea44f?style=for-the-badge&logo=githubpages&logoColor=white)](https://ath1t.github.io/my-mbti-test/)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-## ✨ အဓိက ပါဝင်သော Feature များ
+[🌐 Live Demo (တိုက်ရိုက်အသုံးပြုရန်)](https://ath1t.github.io/my-mbti-test/) • [✨ Features](#-အဓိက-ပါဝင်သော-အချက်အလက်များ-features) • [🚀 Quick Start](#-စတင်အသုံးပြုပုံ-getting-started) • [🛠️ Tech Stack](#️-နည်းပညာပိုင်းဆိုင်ရာ-အချက်အလက်များ-tech-stack)
 
-- **User-Friendly UI:** Web ရော Mobile မှာပါ သေချာမြင်ရစေရန် High Contrast Design ဖြင့် ပြုလုပ်ထားပါသည်။
-- **Responsive Design:** မည်သည့် Device မျိုးနှင့်မဆို အချိုးအစားကျကျ အသုံးပြုနိုင်ပါသည်။
-- **20 Precise Questions:** MBTI Dimensions ၄ ခုလုံးကို တိကျစွာ ခွဲခြမ်းစိတ်ဖြာပေးနိုင်မည့် မေးခွန်း ၂၀ ပါဝင်ပါသည်။
-- **Instant Results:** စစ်ဆေးမှုအပြီးတွင် မိမိ၏ Type နှင့် ၎င်း၏ အသေးစိတ် ဖော်ပြချက်များကို ချက်ချင်း ကြည့်ရှုနိုင်ပါသည်။
-
----
-
-## 🚀 စတင်အသုံးပြုပုံ (How to Run)
-
-ဤ Project သည် HTML/CSS/JS သီးသန့် (Static Site) ဖြစ်သောကြောင့် အသုံးပြုရန် အလွန်လွယ်ကူပါသည် -
-
-1. Repository ကို **Download/Clone** လုပ်ပါ။
-2. `index.html` ဖိုင်ကို Browser ဖြင့် ဖွင့်ပါ။
-3. "စစ်ဆေးမှု စတင်ရန်" ကို နှိပ်၍ မေးခွန်းများကို ဖြေဆိုပါ။
+</div>
 
 ---
 
-## 🛠 နည်းပညာပိုင်းဆိုင်ရာ အချက်အလက်များ
+## 📖 အကျဉ်းချုပ် (Overview)
 
-- **Frontend:** HTML5, CSS3 (Flexbox, Media Queries)
-- **Logic:** Vanilla JavaScript
-- **Fonts:** Google Fonts (Padauk) - မြန်မာဘာသာ ဖတ်ရှုရ အဆင်ပြေစေရန်
+ဤ Project သည် လူသားတို့၏ ကိုယ်ရည်ကိုယ်သွေးနှင့် စိတ်နေစိတ်ထားများကို ခွဲခြားသတ်မှတ်ပေးသော **MBTI (Myers-Briggs Type Indicator)** စစ်ဆေးမှုကို မြန်မာဘာသာဖြင့် လွယ်ကူတိကျစွာ ပြုလုပ်နိုင်ရန် ဖန်တီးထားသည့် Static Web Application တစ်ခု ဖြစ်ပါသည်။
 
----
-
-## ⚖️ လိုက်နာရန် အချက်များ
-
-ဤစစ်ဆေးမှုသည် ပညာပေးရန်နှင့် မိမိကိုယ်မိမိ ပိုမိုနားလည်စေရန်သာ ရည်ရွယ်ပါသည်။ ပညာရပ်ဆိုင်ရာ စိတ်ပညာဆိုင်ရာ အကြံပေးချက်များအဖြစ် အပြည့်အဝ အသုံးမပြုသင့်ပါ။
+> **🔗 Live Application:** [https://ath1t.github.io/my-mbti-test/](https://ath1t.github.io/my-mbti-test/)
 
 ---
 
-## 👤 ဖန်တီးသူ (Author)
-- **Name:** Htun Thit Oo (Thio)
-- **Project Goal:** မြန်မာလူငယ်များအတွက် ကိုယ်ရည်ကိုယ်သွေး စစ်ဆေးသည့် Tool ကောင်းတစ်ခု ဖန်တီးပေးရန်။
+## ✨ အဓိက ပါဝင်သော အချက်အလက်များ (Features)
+
+* **🎨 Accessible & High-Contrast UI:** Desktop ရော Mobile ဖုန်းများမှာပါ စာလုံးများ ရှင်းလင်းပြတ်သားစွာ မြင်ရစေရန် High Contrast ဒီဇိုင်းဖြင့် ဖန်တီးထားပါသည်။
+* **📱 Fully Responsive Design:** မည်သည့် Screen Size (Mobile, Tablet, Desktop) နှင့်မဆို အချိုးအစားကျကျ အသုံးပြုနိုင်ပါသည်။
+* **🎯 20 Targeted Questions:** MBTI အဓိက Dimensions ၄ ခုဖြစ်သော *(E/I, S/N, T/F, J/P)* တို့ကို တိကျစွာ ခွဲခြမ်းစိတ်ဖြာပေးနိုင်မည့် မေးခွန်း ၂၀ ပါဝင်ပါသည်။
+* **⚡ Instant Evaluation & Insights:** မေးခွန်းများ ဖြေဆိုပြီးသည်နှင့် မိမိ၏ Personality Type (ဥပမာ - INTJ, ENFP) နှင့် ၎င်း၏ အသေးစိတ် လက္ခဏာရပ်များကို ချက်ချင်း ကြည့်ရှုနိုင်ပါသည်။
+* **🪶 Zero-Dependency Architecture:** ပြင်ပ Framework များ မလိုအပ်ဘဲ Pure HTML, CSS, JavaScript တို့ဖြင့်သာ တည်ဆောက်ထားသောကြောင့် Loading မြန်ဆန်ပါသည်။
+
+---
+
+## 🚀 စတင်အသုံးပြုပုံ (Getting Started)
+
+ဤ Project သည် Static Web Application ဖြစ်သောကြောင့် Server Setup လုပ်ရန် မလိုအပ်ဘဲ အလွယ်တကူ စမ်းသပ်အသုံးပြုနိုင်ပါသည်။
+
+### 1. Online မှ တိုက်ရိုက်အသုံးပြုရန်
+Browser မှတစ်ဆင့် [Live Demo Link](https://ath1t.github.io/my-mbti-test/) ကို နှိပ်ပြီး ချက်ချင်း စစ်ဆေးနိုင်ပါသည်။
+
+### 2. Local စက်ထဲတွင် Run ရန်
+1. Repository ကို Clone လုပ်ပါ (သို့မဟုတ် ZIP ဖိုင် Download ဆွဲပါ) -
+   ```bash
+   git clone [https://github.com/ath1t/my-mbti-test.git](https://github.com/ath1t/my-mbti-test.git)
